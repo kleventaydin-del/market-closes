@@ -1,0 +1,20 @@
+ticker,section,issue
+TSM,currency,"price in USD, financials in TWD: computed multiples may be off; prefer Yahoo's own ratios"
+TSM,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+ASML,currency,"price in USD, financials in EUR: computed multiples may be off; prefer Yahoo's own ratios"
+ASML,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+8035.T,valuation,"computed P/E FY2 16.3 differs from Yahoo forward P/E 6.8; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+6857.T,valuation,"computed P/E FY2 19.8 differs from Yahoo forward P/E 118.5; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+7011.T,valuation,"computed P/E FY2 17.7 differs from Yahoo forward P/E 30.5; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+6501.T,valuation,"computed P/E FY2 21.1 differs from Yahoo forward P/E 30.9; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+ABBN.SW,currency,"price in CHF, financials in USD: computed multiples may be off; prefer Yahoo's own ratios"
+CCJ,currency,"price in USD, financials in CAD: computed multiples may be off; prefer Yahoo's own ratios"
+SAAB-B.ST,valuation,"computed P/E FY2 33.1 differs from Yahoo forward P/E 64.5; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+PANW,valuation,"computed P/E FY2 170.1 differs from Yahoo forward P/E 74.5; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+SPCX,valuation,"computed P/E FY2 31.5 differs from Yahoo forward P/E 48.7; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+ANT,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+KCHOL.IS,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+THYAO.IS,currency,"price in TRY, financials in USD: computed multiples may be off; prefer Yahoo's own ratios"
+THYAO.IS,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+THYAO.IS,currency,"revenue estimates appear to be in the price currency, not the accounts currency"
+MGROS.IS,valuation,"computed P/E FY2 6.8 differs from Yahoo forward P/E 5.1; check (one-offs, adjusted vs reported, or fiscal-year timing)"
