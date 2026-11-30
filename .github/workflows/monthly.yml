@@ -1,8 +1,8 @@
 name: Monthly market data
 on:
   schedule:
-    - cron: "0 6 13 * *"    # 13th, 06:00 UTC
-    - cron: "0 6 14 * *"    # 14th, retry if the 13th failed
+    - cron: "30 21 12 * *"   # 12th, 21:30 UTC, after all markets close
+    - cron: "30 21 13 * *"   # 13th, retry if the 12th failed
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ jobs:
       - name: Skip the retry if this month's pull already succeeded
         id: check
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%d)" = "14" ] && [ -f monthly/pull_status.json ] \
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%d)" = "13" ] && [ -f monthly/pull_status.json ] \
              && grep -q "\"pulled_on\": \"$(date -u -d yesterday +%F)\"" monthly/pull_status.json; then
             echo "skip=true" >> $GITHUB_OUTPUT; fi
       - uses: actions/setup-python@v5
