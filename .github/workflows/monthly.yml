@@ -1,0 +1,38 @@
+name: Monthly market data
+on:
+  schedule:
+    - cron: "0 6 13 * *"    # 13th, 06:00 UTC
+    - cron: "0 6 14 * *"    # 14th, retry if the 13th failed
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip the retry if this month's pull already succeeded
+        id: check
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%d)" = "14" ] && [ -f monthly/pull_status.json ] \
+             && grep -q "\"pulled_on\": \"$(date -u -d yesterday +%F)\"" monthly/pull_status.json; then
+            echo "skip=true" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+      - if: steps.check.outputs.skip != 'true'
+        run: pip install yfinance pandas numpy openpyxl
+      - if: steps.check.outputs.skip != 'true'
+        run: python monthly/pull_data.py
+      - name: Commit results
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          git config user.name "closes-bot"
+          git config user.email "closes-bot@users.noreply.github.com"
+          git add monthly/
+          git diff --cached --quiet && exit 0
+          git commit -m "Monthly market data $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
