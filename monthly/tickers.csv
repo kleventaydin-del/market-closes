@@ -1,0 +1,76 @@
+ticker,name,theme,subsegment
+QQQ,Invesco QQQ,Benchmark,
+TQQQ,ProShares UltraPro QQQ,Benchmark,Leveraged
+NVDA,Nvidia,AI infrastructure,Compute
+AMD,AMD,AI infrastructure,Compute
+AVGO,Broadcom,AI infrastructure,Custom chips and networking
+MU,Micron,AI infrastructure,Memory
+000660.KS,SK Hynix,AI infrastructure,Memory
+TSM,TSMC,AI infrastructure,Foundry
+ASML,ASML,AI infrastructure,Equipment
+LRCX,Lam Research,AI infrastructure,Equipment
+ANET,Arista Networks,AI infrastructure,Networking and optics
+COHR,Coherent,AI infrastructure,Networking and optics
+CRWV,CoreWeave,AI infrastructure,Neocloud option
+NBIS,Nebius,AI infrastructure,Neocloud option
+005930.KS,Samsung Electronics,AI infrastructure,Memory
+MRVL,Marvell Technology,AI infrastructure,Custom chips and networking
+ARM,Arm Holdings,AI infrastructure,Compute
+AMAT,Applied Materials,AI infrastructure,Equipment
+KLAC,KLA,AI infrastructure,Equipment
+8035.T,Tokyo Electron,AI infrastructure,Equipment
+6857.T,Advantest,AI infrastructure,Equipment
+ASM.AS,ASM International,AI infrastructure,Equipment
+BESI.AS,BE Semiconductor,AI infrastructure,Advanced packaging
+APH,Amphenol,AI infrastructure,Connectivity and systems
+DELL,Dell Technologies,AI infrastructure,Connectivity and systems
+ALAB,Astera Labs,AI infrastructure,Connectivity and systems
+MPWR,Monolithic Power Systems,AI infrastructure,Connectivity and systems
+LITE,Lumentum,AI infrastructure,Networking and optics
+CIEN,Ciena,AI infrastructure,Networking and optics
+CRDO,Credo Technology,AI infrastructure,Networking and optics
+MSFT,Microsoft,Cloud platforms,Self-funded
+GOOGL,Alphabet,Cloud platforms,Heavy spender
+AMZN,Amazon,Cloud platforms,Heavy spender
+META,Meta,Cloud platforms,Self-funded
+ORCL,Oracle,Cloud platforms,Levered challenger
+GEV,GE Vernova,Power and grid,Turbines and generation
+ENR.DE,Siemens Energy,Power and grid,Turbines and generation
+SU.PA,Schneider Electric,Power and grid,Grid equipment
+PRY.MI,Prysmian,Power and grid,Grid equipment
+VRT,Vertiv,Power and grid,Data-centre electrical
+ETN,Eaton,Power and grid,Data-centre electrical
+CEG,Constellation Energy,Power and grid,Nuclear operator
+7011.T,Mitsubishi Heavy Industries,Power and grid,Turbines and generation
+6501.T,Hitachi,Power and grid,Grid equipment
+ABBN.SW,ABB,Power and grid,Grid equipment
+HUBB,Hubbell,Power and grid,Grid equipment
+NEX.PA,Nexans,Power and grid,Grid equipment
+PWR,Quanta Services,Power and grid,Grid construction
+LR.PA,Legrand,Power and grid,Data-centre electrical
+VST,Vistra,Power and grid,Nuclear operator
+CCJ,Cameco,Power and grid,Nuclear fuel
+RHM.DE,Rheinmetall,Defence,Land and munitions
+SAAB-B.ST,Saab,Defence,Air and missiles
+KOG.OL,Kongsberg,Defence,Air and missiles
+HAG.DE,Hensoldt,Defence,Electronics
+HO.PA,Thales,Defence,Electronics
+LDO.MI,Leonardo,Defence,Diversified
+BA.L,BAE Systems,Defence,Diversified
+R3NK.DE,Renk,Defence,Land and munitions
+012450.KS,Hanwha Aerospace,Defence,Land and munitions
+AM.PA,Dassault Aviation,Defence,Air and missiles
+BAB.L,Babcock International,Defence,Diversified
+CRWD,CrowdStrike,Cybersecurity,Endpoint and platform
+PANW,Palo Alto Networks,Cybersecurity,Network and SASE
+ZS,Zscaler,Cybersecurity,Network and SASE
+FTNT,Fortinet,Cybersecurity,Network and SASE
+NET,Cloudflare,Cybersecurity,Network and SASE
+CHKP,Check Point Software,Cybersecurity,Network and SASE
+OKTA,Okta,Cybersecurity,Identity
+SPCX,SpaceX,Watch,Space
+LLY,Eli Lilly,Watch,Obesity
+ANT,Anthropic,Watch,AI models
+KCHOL.IS,Koc Holding,Turkey,Holding
+THYAO.IS,Turkish Airlines,Turkey,Airline
+MGROS.IS,Migros,Turkey,Retail

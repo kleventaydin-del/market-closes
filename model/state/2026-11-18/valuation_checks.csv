@@ -1,0 +1,39 @@
+t,theme,ours,mech,dev,exp,exp_m2,ud,ud_m2,buy
+NVDA,AI infrastructure,14,22.8,-0.39,0.44,0.24,5.02,2.4,True
+AMD,AI infrastructure,24,23.2,0.03,-0.261,-0.32,0.26,0.14,False
+AVGO,AI infrastructure,21,20.4,0.03,0.123,0.018,1.75,1.12,True
+TSM,AI infrastructure,19,17.1,0.11,0.185,0.059,1.93,1.11,True
+ASML,AI infrastructure,24,17.6,0.36,0.053,-0.034,1.22,0.79,False
+LRCX,AI infrastructure,18,16.5,0.09,-0.014,-0.122,0.92,0.56,False
+MSFT,Cloud platforms,24,18.1,0.33,0.125,0.031,2.15,1.1,True
+META,Cloud platforms,21,18.9,0.11,0.102,-0.004,1.49,0.84,True
+GOOGL,Cloud platforms,20,17.6,0.14,0.034,-0.069,1.09,0.55,False
+AMZN,Cloud platforms,25,19.8,0.26,-0.037,-0.114,0.65,0.37,False
+LLY,Watch,31,30.8,0.01,0.08,0.009,1.28,0.86,False
+ENR.DE,Power and grid,18,22.8,-0.21,0.197,0.062,2.07,1.14,True
+PRY.MI,Power and grid,18,22.8,-0.21,0.057,-0.062,1.14,0.63,False
+VRT,Power and grid,22,22.8,-0.04,0.039,-0.055,1.07,0.74,False
+RHM.DE,Defence,18,20.1,-0.1,0.123,0.001,1.7,1.08,False
+LDO.MI,Defence,18,16.7,0.08,0.038,-0.08,1.0,0.45,False
+MRVL,AI infrastructure,20,19.2,0.04,-0.04,-0.134,0.83,0.54,False
+ARM,AI infrastructure,40,15.5,1.58,-0.367,-0.399,-0.13,-0.18,False
+AMAT,AI infrastructure,18,15.5,0.16,0.196,0.064,2.13,1.29,True
+KLAC,AI infrastructure,22,15.5,0.42,0.032,-0.063,1.08,0.68,False
+8035.T,AI infrastructure,18,16.4,0.1,0.032,-0.081,1.12,0.69,False
+6857.T,AI infrastructure,22,19.6,0.12,0.097,-0.003,1.37,0.94,False
+ASM.AS,AI infrastructure,22,17.7,0.24,0.097,-0.002,1.48,0.98,True
+BESI.AS,AI infrastructure,25,23.2,0.08,0.02,-0.061,1.01,0.73,False
+APH,AI infrastructure,24,16.9,0.42,0.079,-0.013,1.26,0.75,False
+DELL,AI infrastructure,12,20.0,-0.4,0.023,-0.147,1.04,0.47,False
+MPWR,AI infrastructure,28,19.4,0.44,-0.055,-0.123,0.67,0.45,False
+LITE,AI infrastructure,14,23.2,-0.4,-0.054,-0.183,0.91,0.54,False
+CIEN,AI infrastructure,22,23.2,-0.05,-0.22,-0.29,0.28,0.13,False
+SAAB-B.ST,Defence,26,18.4,0.41,-0.201,-0.263,0.16,0.02,False
+KOG.OL,Defence,26,13.4,0.94,-0.162,-0.227,0.28,0.12,False
+HAG.DE,Defence,26,19.4,0.34,-0.209,-0.271,0.18,0.05,False
+HO.PA,Defence,20,13.4,0.49,0.079,-0.029,1.47,0.74,False
+BA.L,Defence,20,13.4,0.49,0.015,-0.088,0.89,0.39,False
+R3NK.DE,Defence,18,15.6,0.15,0.078,-0.042,1.26,0.76,False
+012450.KS,Defence,15,20.1,-0.25,0.2,0.041,2.04,1.14,False
+AM.PA,Defence,18,14.5,0.24,0.09,-0.034,1.41,0.65,False
+BAB.L,Defence,17,20.1,-0.15,0.206,0.062,2.45,1.11,True
