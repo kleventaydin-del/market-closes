@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04 05:25",
+ "generated_utc": "2026-12-04 11:09",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -33,66 +33,66 @@
   },
   "VIX": {
    "symbol": "^VIX",
-   "date": "2026-12-03",
-   "close": 18.46,
-   "prev_close": 18.38,
-   "change_pct": 0.44
+   "date": "2026-12-04",
+   "close": 20.54,
+   "prev_close": 18.46,
+   "change_pct": 11.27
   },
   "US10Y": {
    "symbol": "^TNX",
    "date": "2026-12-03",
    "close": 5.076,
    "prev_close": 5.076,
-   "change_pct": -0.0
+   "change_pct": 0.0
   },
   "BRENT": {
    "symbol": "BZ=F",
    "date": "2026-12-04",
-   "close": 89.27,
+   "close": 90.84,
    "prev_close": 92.94,
-   "change_pct": -3.95
+   "change_pct": -2.26
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
    "date": "2026-12-04",
-   "close": 50.9423,
+   "close": 50.9906,
    "prev_close": 50.8845,
-   "change_pct": 0.11
+   "change_pct": 0.21
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-03",
-   "close": 10888.2002,
-   "prev_close": 11107.5996,
-   "change_pct": -1.98
+   "date": "2026-12-04",
+   "close": 10890.0303,
+   "prev_close": 10888.2002,
+   "change_pct": 0.02
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-03",
-   "close": 14660.7002,
-   "prev_close": 14900.2002,
-   "change_pct": -1.61
+   "date": "2026-12-04",
+   "close": 14574.7998,
+   "prev_close": 14660.7002,
+   "change_pct": -0.59
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
-   "date": "2026-12-02",
-   "close": 191.0,
-   "prev_close": 192.8,
-   "change_pct": -0.93
+   "date": "2026-12-04",
+   "close": 188.1,
+   "prev_close": 187.0,
+   "change_pct": 0.59
   },
   "THYAO": {
    "symbol": "THYAO.IS",
-   "date": "2026-12-02",
-   "close": 317.25,
-   "prev_close": 319.25,
-   "change_pct": -0.63
+   "date": "2026-12-04",
+   "close": 318.5,
+   "prev_close": 319.0,
+   "change_pct": -0.16
   },
   "MGROS": {
    "symbol": "MGROS.IS",
-   "date": "2026-12-02",
-   "close": 418.0,
-   "prev_close": 417.5,
-   "change_pct": 0.12
+   "date": "2026-12-04",
+   "close": 401.75,
+   "prev_close": 404.5,
+   "change_pct": -0.68
   }
  }
 }
