@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03 21:40",
+ "generated_utc": "2026-12-04 05:25",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -13,7 +13,7 @@
   "NASDAQ100": {
    "symbol": "^NDX",
    "date": "2026-12-03",
-   "close": 27610.9922,
+   "close": 27610.9902,
    "prev_close": 27367.5605,
    "change_pct": 0.89
   },
@@ -47,31 +47,31 @@
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "date": "2026-12-03",
-   "close": 90.08,
-   "prev_close": 95.33,
-   "change_pct": -5.51
+   "date": "2026-12-04",
+   "close": 89.27,
+   "prev_close": 92.94,
+   "change_pct": -3.95
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
-   "date": "2026-12-03",
-   "close": 50.8707,
-   "prev_close": 50.8555,
-   "change_pct": 0.03
+   "date": "2026-12-04",
+   "close": 50.9423,
+   "prev_close": 50.8845,
+   "change_pct": 0.11
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-02",
-   "close": 11107.5996,
-   "prev_close": 11140.5996,
-   "change_pct": -0.3
+   "date": "2026-12-03",
+   "close": 10888.2002,
+   "prev_close": 11107.5996,
+   "change_pct": -1.98
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-02",
-   "close": 14900.2002,
-   "prev_close": 14723.4004,
-   "change_pct": 1.2
+   "date": "2026-12-03",
+   "close": 14660.7002,
+   "prev_close": 14900.2002,
+   "change_pct": -1.61
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
