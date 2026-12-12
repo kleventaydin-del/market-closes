@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11 21:09",
+ "generated_utc": "2026-12-12 11:55",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -13,7 +13,7 @@
   "NASDAQ100": {
    "symbol": "^NDX",
    "date": "2026-12-11",
-   "close": 26312.8457,
+   "close": 26312.8496,
    "prev_close": 25980.1191,
    "change_pct": 1.28
   },
@@ -34,9 +34,9 @@
   "VIX": {
    "symbol": "^VIX",
    "date": "2026-12-11",
-   "close": 23.67,
+   "close": 23.25,
    "prev_close": 26.23,
-   "change_pct": -9.76
+   "change_pct": -11.36
   },
   "US10Y": {
    "symbol": "^TNX",
@@ -48,51 +48,51 @@
   "BRENT": {
    "symbol": "BZ=F",
    "date": "2026-12-11",
-   "close": 82.92,
+   "close": 84.77,
    "prev_close": 90.18,
-   "change_pct": -8.05
+   "change_pct": -6.0
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
    "date": "2026-12-11",
-   "close": 51.2038,
+   "close": 51.1839,
    "prev_close": 51.0024,
-   "change_pct": 0.39
+   "change_pct": 0.36
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-10",
-   "close": 10839.5,
-   "prev_close": 10812.2002,
-   "change_pct": 0.25
+   "date": "2026-12-11",
+   "close": 10776.0,
+   "prev_close": 10839.5,
+   "change_pct": -0.59
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-10",
-   "close": 14027.0,
-   "prev_close": 13994.9004,
-   "change_pct": 0.23
+   "date": "2026-12-11",
+   "close": 14084.5996,
+   "prev_close": 14027.0,
+   "change_pct": 0.41
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
-   "date": "2026-12-10",
-   "close": 183.2,
-   "prev_close": 181.8,
-   "change_pct": 0.77
+   "date": "2026-12-11",
+   "close": 178.6,
+   "prev_close": 183.2,
+   "change_pct": -2.51
   },
   "THYAO": {
    "symbol": "THYAO.IS",
-   "date": "2026-12-10",
-   "close": 314.0,
-   "prev_close": 309.5,
-   "change_pct": 1.45
+   "date": "2026-12-11",
+   "close": 334.0,
+   "prev_close": 314.0,
+   "change_pct": 6.37
   },
   "MGROS": {
    "symbol": "MGROS.IS",
-   "date": "2026-12-10",
-   "close": 402.25,
-   "prev_close": 394.5,
-   "change_pct": 1.96
+   "date": "2026-12-11",
+   "close": 402.75,
+   "prev_close": 402.25,
+   "change_pct": 0.12
   }
  }
 }
