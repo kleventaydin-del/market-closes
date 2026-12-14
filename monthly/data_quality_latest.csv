@@ -5,20 +5,21 @@ ASML,currency,"price in USD, financials in EUR: computed multiples may be off; p
 ASML,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
 ASML,options,implied move not computed
 KLAC,options,implied move not computed
-8035.T,valuation,"computed P/E FY2 14.1 differs from Yahoo forward P/E 6.0; check (one-offs, adjusted vs reported, or fiscal-year timing)"
-6857.T,valuation,"computed P/E FY2 17.7 differs from Yahoo forward P/E 107.3; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+8035.T,valuation,"computed P/E FY2 14.3 differs from Yahoo forward P/E 6.1; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+6857.T,valuation,"computed P/E FY2 18.4 differs from Yahoo forward P/E 111.8; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 APH,options,implied move not computed
-META,options,implied move not computed
-7011.T,valuation,"computed P/E FY2 18.4 differs from Yahoo forward P/E 32.6; check (one-offs, adjusted vs reported, or fiscal-year timing)"
-6501.T,valuation,"computed P/E FY2 20.3 differs from Yahoo forward P/E 29.8; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+GEV,options,implied move not computed
+7011.T,valuation,"computed P/E FY2 18.3 differs from Yahoo forward P/E 32.4; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+6501.T,valuation,"computed P/E FY2 20.7 differs from Yahoo forward P/E 30.4; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 ABBN.SW,currency,"price in CHF, financials in USD: computed multiples may be off; prefer Yahoo's own ratios"
 CCJ,currency,"price in USD, financials in CAD: computed multiples may be off; prefer Yahoo's own ratios"
-SAAB-B.ST,valuation,"computed P/E FY2 36.9 differs from Yahoo forward P/E 72.3; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+SAAB-B.ST,valuation,"computed P/E FY2 36.7 differs from Yahoo forward P/E 71.7; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 PANW,valuation,"computed P/E FY2 203.7 differs from Yahoo forward P/E 89.3; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 SPCX,valuation,"computed P/E FY2 33.4 differs from Yahoo forward P/E 49.7; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 ANT,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
+ANT,valuation,"computed P/E FY2 316.1 differs from Yahoo forward P/E 1000.1; check (one-offs, adjusted vs reported, or fiscal-year timing)"
 KCHOL.IS,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
 THYAO.IS,currency,"price in TRY, financials in USD: computed multiples may be off; prefer Yahoo's own ratios"
 THYAO.IS,valuation,Yahoo enterprise value differs from own calculation by more than 50%; own figure used
 THYAO.IS,currency,"revenue estimates appear to be in the price currency, not the accounts currency"
-MGROS.IS,valuation,"computed P/E FY2 6.6 differs from Yahoo forward P/E 5.0; check (one-offs, adjusted vs reported, or fiscal-year timing)"
+MGROS.IS,valuation,"computed P/E FY2 6.7 differs from Yahoo forward P/E 5.1; check (one-offs, adjusted vs reported, or fiscal-year timing)"
