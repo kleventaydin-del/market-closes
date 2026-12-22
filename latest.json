@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22 03:25",
+ "generated_utc": "2026-12-22 11:53",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -13,14 +13,14 @@
   "NASDAQ100": {
    "symbol": "^NDX",
    "date": "2026-12-21",
-   "close": 27897.916,
+   "close": 27897.9199,
    "prev_close": 27826.7598,
    "change_pct": 0.26
   },
   "NASDAQ_COMP": {
    "symbol": "^IXIC",
    "date": "2026-12-21",
-   "close": 25017.2832,
+   "close": 25017.2793,
    "prev_close": 24888.1797,
    "change_pct": 0.52
   },
@@ -33,10 +33,10 @@
   },
   "VIX": {
    "symbol": "^VIX",
-   "date": "2026-12-21",
-   "close": 17.0,
-   "prev_close": 17.39,
-   "change_pct": -2.24
+   "date": "2026-12-22",
+   "close": 17.77,
+   "prev_close": 17.0,
+   "change_pct": 4.53
   },
   "US10Y": {
    "symbol": "^TNX",
@@ -47,10 +47,10 @@
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "date": "2026-12-21",
-   "close": 88.4,
-   "prev_close": 90.02,
-   "change_pct": -1.8
+   "date": "2026-12-22",
+   "close": 89.76,
+   "prev_close": 90.61,
+   "change_pct": -0.94
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
@@ -61,38 +61,38 @@
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-21",
-   "close": 11098.0,
-   "prev_close": 11010.0,
-   "change_pct": 0.8
+   "date": "2026-12-22",
+   "close": 11023.96,
+   "prev_close": 11098.0,
+   "change_pct": -0.67
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-21",
-   "close": 14292.4004,
-   "prev_close": 13964.2002,
-   "change_pct": 2.35
+   "date": "2026-12-22",
+   "close": 14288.4102,
+   "prev_close": 14292.4004,
+   "change_pct": -0.03
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
-   "date": "2026-12-18",
-   "close": 181.1,
-   "prev_close": 179.6,
-   "change_pct": 0.84
+   "date": "2026-12-22",
+   "close": 180.2,
+   "prev_close": 181.3,
+   "change_pct": -0.61
   },
   "THYAO": {
    "symbol": "THYAO.IS",
-   "date": "2026-12-18",
-   "close": 337.75,
-   "prev_close": 331.0,
-   "change_pct": 2.04
+   "date": "2026-12-22",
+   "close": 336.75,
+   "prev_close": 339.5,
+   "change_pct": -0.81
   },
   "MGROS": {
    "symbol": "MGROS.IS",
-   "date": "2026-12-18",
-   "close": 415.0,
-   "prev_close": 414.0,
-   "change_pct": 0.24
+   "date": "2026-12-22",
+   "close": 408.25,
+   "prev_close": 416.25,
+   "change_pct": -1.92
   }
  }
 }
