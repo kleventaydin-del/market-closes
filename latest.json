@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25 02:42",
+ "generated_utc": "2026-12-25 11:41",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -13,7 +13,7 @@
   "NASDAQ100": {
    "symbol": "^NDX",
    "date": "2026-12-24",
-   "close": 28003.5117,
+   "close": 28003.5098,
    "prev_close": 27865.0391,
    "change_pct": 0.5
   },
@@ -48,51 +48,51 @@
   "BRENT": {
    "symbol": "BZ=F",
    "date": "2026-12-24",
-   "close": 88.22,
+   "close": 90.8,
    "prev_close": 90.65,
-   "change_pct": -2.68
+   "change_pct": 0.17
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
    "date": "2026-12-25",
-   "close": 51.6112,
+   "close": 51.5982,
    "prev_close": 51.6168,
-   "change_pct": -0.01
+   "change_pct": -0.04
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-24",
-   "close": 11094.4004,
-   "prev_close": 10949.4004,
-   "change_pct": 1.32
+   "date": "2026-12-25",
+   "close": 11069.6797,
+   "prev_close": 11094.4004,
+   "change_pct": -0.22
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-24",
-   "close": 14811.2002,
-   "prev_close": 14385.5,
-   "change_pct": 2.96
+   "date": "2026-12-25",
+   "close": 14907.25,
+   "prev_close": 14811.2002,
+   "change_pct": 0.65
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
-   "date": "2026-12-23",
-   "close": 180.3,
-   "prev_close": 178.2,
-   "change_pct": 1.18
+   "date": "2026-12-25",
+   "close": 179.9,
+   "prev_close": 180.8,
+   "change_pct": -0.5
   },
   "THYAO": {
    "symbol": "THYAO.IS",
-   "date": "2026-12-23",
-   "close": 339.0,
-   "prev_close": 333.5,
-   "change_pct": 1.65
+   "date": "2026-12-25",
+   "close": 337.5,
+   "prev_close": 340.25,
+   "change_pct": -0.81
   },
   "MGROS": {
    "symbol": "MGROS.IS",
-   "date": "2026-12-23",
-   "close": 403.5,
-   "prev_close": 403.0,
-   "change_pct": 0.12
+   "date": "2026-12-25",
+   "close": 403.75,
+   "prev_close": 407.0,
+   "change_pct": -0.8
   }
  }
 }
