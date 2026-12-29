@@ -1,77 +1,77 @@
 {
- "generated_utc": "2026-12-26 11:10",
+ "generated_utc": "2026-12-29 04:18",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
   "QQQ": {
    "symbol": "QQQ",
-   "date": "2026-12-24",
-   "close": 680.84,
-   "prev_close": 677.26,
-   "change_pct": 0.53
+   "date": "2026-12-28",
+   "close": 678.67,
+   "prev_close": 680.84,
+   "change_pct": -0.32
   },
   "NASDAQ100": {
    "symbol": "^NDX",
-   "date": "2026-12-24",
-   "close": 28003.5098,
-   "prev_close": 27865.0391,
-   "change_pct": 0.5
+   "date": "2026-12-28",
+   "close": 27924.6348,
+   "prev_close": 28003.5098,
+   "change_pct": -0.28
   },
   "NASDAQ_COMP": {
    "symbol": "^IXIC",
-   "date": "2026-12-24",
-   "close": 25187.1504,
-   "prev_close": 25028.9609,
-   "change_pct": 0.63
+   "date": "2026-12-28",
+   "close": 25090.6309,
+   "prev_close": 25187.1504,
+   "change_pct": -0.38
   },
   "SP500": {
    "symbol": "^GSPC",
-   "date": "2026-12-24",
-   "close": 7430.9302,
-   "prev_close": 7378.4399,
-   "change_pct": 0.71
+   "date": "2026-12-28",
+   "close": 7418.9702,
+   "prev_close": 7430.9302,
+   "change_pct": -0.16
   },
   "VIX": {
    "symbol": "^VIX",
-   "date": "2026-12-24",
-   "close": 14.82,
-   "prev_close": 15.68,
-   "change_pct": -5.48
+   "date": "2026-12-28",
+   "close": 15.43,
+   "prev_close": 14.82,
+   "change_pct": 4.12
   },
   "US10Y": {
    "symbol": "^TNX",
-   "date": "2026-12-24",
-   "close": 5.028,
+   "date": "2026-12-28",
+   "close": 5.036,
    "prev_close": 5.028,
-   "change_pct": 0.0
+   "change_pct": 0.16
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "date": "2026-12-24",
-   "close": 90.8,
-   "prev_close": 90.65,
-   "change_pct": 0.17
+   "date": "2026-12-28",
+   "close": 89.12,
+   "prev_close": 90.8,
+   "change_pct": -1.85
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
-   "date": "2026-12-26",
-   "close": 51.6098,
-   "prev_close": 51.6168,
-   "change_pct": -0.01
+   "date": "2026-12-29",
+   "close": 51.6644,
+   "prev_close": 51.648,
+   "change_pct": 0.03
   },
   "BIST100": {
    "symbol": "XU100.IS",
-   "date": "2026-12-25",
-   "close": 11073.5,
-   "prev_close": 11094.4004,
-   "change_pct": -0.19
+   "date": "2026-12-28",
+   "close": 11043.2998,
+   "prev_close": 11073.5,
+   "change_pct": -0.27
   },
   "XBANK": {
    "symbol": "XBANK.IS",
-   "date": "2026-12-24",
-   "close": 14811.2002,
-   "prev_close": 14385.5,
-   "change_pct": 2.96
+   "date": "2026-12-28",
+   "close": 14861.9004,
+   "prev_close": 14811.2002,
+   "change_pct": 0.34
   },
   "KCHOL": {
    "symbol": "KCHOL.IS",
