@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01 13:01",
+ "generated_utc": "2027-01-02 02:48",
  "note": "End-of-day closes from Yahoo Finance; check each date before use.",
  "failed": [],
  "latest": {
@@ -54,10 +54,10 @@
   },
   "USDTRY": {
    "symbol": "USDTRY=X",
-   "date": "2027-01-01",
-   "close": 51.8364,
-   "prev_close": 51.7888,
-   "change_pct": 0.09
+   "date": "2026-12-31",
+   "close": 51.7888,
+   "prev_close": 51.6931,
+   "change_pct": 0.19
   },
   "BIST100": {
    "symbol": "XU100.IS",
